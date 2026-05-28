@@ -2,7 +2,7 @@
 
 ## About Me
 - I really enjoy developing machine learning and software systems from end-to-end.
-- Incoming ML Researcher @ Krembil Brain Institute. 
+- Currently an ML Researcher @ Krembil Brain Institute (UHN). 
 - I enjoy playing competitive ultimate frisbee with both club and university.
 
 ## Experience 
