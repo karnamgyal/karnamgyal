@@ -2,16 +2,23 @@
 
 ## About Me
 - I really enjoy developing machine learning and software systems from end-to-end.
-- Currently an ML Researcher @ Krembil Brain Institute (UHN). 
+- Currently a research intern @ [Krembil Brain Institute](https://kcnhub.com) (UHN), Lankarany Lab.
+- Building [DiscMind](https://github.com/karnamgyal/discmind), a MARL project for ultimate frisbee strategy.
 - I enjoy playing competitive ultimate frisbee with both club and university.
 
-## Experience 
+## Research Internship
+
+[ML Research Student @ Krembil Brain Institute](https://kcnhub.com/members/research-personnel#undergraduates): Summer 2026 — R&D for an ML + RAG tool for real-time DBS mapping to guide surgeons through deep brain stimulation.
+
+## Design Teams
 
 [Post-Stroke Rehabilitation (UTMIST)](https://github.com/post-stroke-rehab): end-to-end ML pipelines to interpret sEMG signals and predict motor intent.
 
 [Bigger Bird (UTMIST)](https://github.com/derkychen/utmist-bigger-bird): sparse attention mechanisms to improve time complexity of long-context Transformer models.
 
 ## What I've Built
+
+[DiscMind](https://github.com/karnamgyal/discmind): ultimate frisbee possession simulator with curriculum RL and MARL for throw/cut decisions inside coach-defined systems.
 
 [Sleep Stage Classification](https://github.com/karnamgyal/sleep-stage-classifier): deep learning pipeline to predict sleep stages from time-series biosignal recordings.
 
