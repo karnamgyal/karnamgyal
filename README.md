@@ -1,27 +1,17 @@
-<h1 align="center">Hi, I'm Karma 👋</h1>
+<h1 align="center">Hi, I'm Karma</h1>
 
 ## About Me
-- I really enjoy developing machine learning and software systems from end-to-end.
-- Currently an ML Researcher @ Krembil Brain Institute (UHN). 
-- I enjoy playing competitive ultimate frisbee with both club and university.
-
-## Experience 
-
-[Post-Stroke Rehabilitation (UTMIST)](https://github.com/post-stroke-rehab): end-to-end ML pipelines to interpret sEMG signals and predict motor intent.
-
-[Bigger Bird (UTMIST)](https://github.com/derkychen/utmist-bigger-bird): sparse attention mechanisms to improve time complexity of long-context Transformer models.
+- In my third year of Electrical & Computer Engineering @ University of Toronto.
+- Currently a Machine Learning Researcher @ University Health Network.
+- My technical interests are in ML pipelines and software infrastructure for inference.
+- I play competitive ultimate frisbee with both club and university.
 
 ## What I've Built
-
-[Sleep Stage Classification](https://github.com/karnamgyal/sleep-stage-classifier): deep learning pipeline to predict sleep stages from time-series biosignal recordings.
-
-[NEOFFI Personality Trait Regressor](https://github.com/karnamgyal/APS360-NEOFFI-Project): deep learning pipeline to predict Big Five personality traits from resting-state fMRI data.
-
-[Verbatim (2nd @ Hack Without Borders)](https://github.com/karnamgyal/HWB_Project): a Python tool using OpenCV that converts live camera text to speech for the visually impaired.
+- [Starglazers (2nd overall @ Ignition Hacks 2026)]
+- [Sleep Stage Classification](https://github.com/karnamgyal/sleep-stage-classifier): deep learning pipeline to predict sleep stages from time-series biosignal recordings.
+- [Verbatim (2nd overall @ Hack Without Borders)](https://github.com/karnamgyal/HWB_Project): a Python tool using OpenCV that converts camera text to speech for the visually impaired.
 
 ## Connect With Me  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karma-namgyal/)
-[![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)](https://tropical-address-50b.notion.site/Karma-Namgyal-1cc209af64a9800f8660f4bbf5c5ce53)
-[![GitHub](https://img.shields.io/badge/GitHub-333333?style=for-the-badge&logo=github&logoColor=white)](https://github.com/karnamgyal)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=karnamgyal&color=blue&style=flat)
