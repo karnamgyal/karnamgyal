@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="michael-jackson-smooth-loop%20(1).gif" width="220" alt="Michael Jackson" />
+<img src="michael-jackson-smooth-loop%20(1).gif" width="380" alt="Michael Jackson" />
 
 # Hi, I'm Karma
 
