@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://media.giphy.com/media/11NZRcK005AM4o/giphy.gif" width="180" alt="pixel art michael jackson" />
+<img src="https://media.giphy.com/media/ex0xnNldbF7MAeWRfa/giphy.gif" width="180" alt="8-bit michael jackson eating popcorn" />
 
 # hi, i'm karma
 
