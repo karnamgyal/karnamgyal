@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://media.giphy.com/media/11NZRcK005AM4o/giphy.gif" width="300" alt="Michael Jackson pixel art by haydiroket" />
+<img src="https://media.giphy.com/media/EdlQI1SetrsGI/giphy.gif" width="300" alt="Michael Jackson pixel art by haydiroket" />
 
 ## <samp>Karma Namgyal</samp>
 
