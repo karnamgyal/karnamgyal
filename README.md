@@ -1,8 +1,8 @@
 <div align="center">
 
-# hi, i'm karma
+<img src="https://media.giphy.com/media/11NZRcK005AM4o/giphy.gif" width="180" alt="pixel art michael jackson" />
 
-<img src="assets/heal-the-world.svg" width="600" alt="terminal running heal_the_world.py" />
+# hi, i'm karma
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karma-namgyal/)
 ![Profile Views](https://komarev.com/ghpvc/?username=karnamgyal&color=C9A227&style=flat-square&label=views)
