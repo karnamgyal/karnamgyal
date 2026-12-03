@@ -8,6 +8,6 @@
 <samp>ML Researcher @ UHN</samp><br/>
 <samp>ECE @ UofT</samp>
 
-[![Site](https://img.shields.io/badge/karma--namgyal.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://karma-namgyal.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karma-namgyal/) ![Profile Views](https://komarev.com/ghpvc/?username=karnamgyal&color=blue&style=flat-square&label=views)
+[![Connect](https://img.shields.io/badge/Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karma-namgyal/) ![Views](https://komarev.com/ghpvc/?username=karnamgyal&color=blue&style=flat-square&label=Views) [![Home](https://img.shields.io/badge/Home-000000?style=flat-square&logo=vercel&logoColor=white)](https://karma-namgyal.vercel.app/)
 
 </div>
