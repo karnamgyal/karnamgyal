@@ -2,7 +2,7 @@
 
 <img src="michael-jackson-smooth-loop%20(1).gif" width="380" alt="Michael Jackson" />
 
-# Hi, I'm Karma
+### Karma Namgyal
 
 Incoming PEY @ Zynga<br/>
 ML Researcher @ UHN<br/>
