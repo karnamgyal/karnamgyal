@@ -4,9 +4,9 @@
 
 ## <samp>Karma Namgyal</samp>
 
-<samp>Incoming PEY @ Zynga</samp><br/>
-<samp>ML Researcher @ UHN</samp><br/>
-<samp>ECE @ UofT</samp>
+<sub><samp>Incoming PEY @ Zynga</samp></sub><br/>
+<sub><samp>ML Researcher @ UHN</samp></sub><br/>
+<sub><samp>ECE @ UofT</samp></sub>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karma-namgyal/) ![Profile Views](https://komarev.com/ghpvc/?username=karnamgyal&color=blue&style=flat-square&label=views)
 
