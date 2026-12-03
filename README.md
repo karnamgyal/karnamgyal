@@ -1,17 +1,29 @@
-<h1 align="center">Hi, I'm Karma</h1>
+<div align="center">
 
-## About Me
-- In my third year of Electrical & Computer Engineering @ University of Toronto.
-- Currently a Machine Learning Researcher @ University Health Network.
-- I play competitive ultimate frisbee with both club and university.
+<img src="https://media.giphy.com/media/l2QZSDxJmnQKc16a4/giphy.gif" width="220" alt="moonwalk" />
 
-## Things I've Worked On
-- [Starglazers (2nd overall @ Ignition Hacks 2026)](https://github.com/karnamgyal/starry-night): mapping software using various ML models to analyze existing light pollution and predict future trends.
-- [Post-Stroke Rehabilitation (UTMIST)](https://github.com/post-stroke-rehab): end-to-end ML pipelines to interpret sEMG signals and predict motor intent.
-- [Sleep Stage Classification](https://github.com/karnamgyal/sleep-stage-classifier): deep learning pipeline to predict sleep stages from time-series biosignal recordings.
-- [Verbatim (2nd overall @ Hack Without Borders)](https://github.com/karnamgyal/HWB_Project): a Python tool using OpenCV that converts camera text to speech for the visually impaired.
+# hi, i'm karma 🕺
 
-## Connect With Me  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karma-namgyal/)
+ECE @ UofT · ML Researcher @ UHN · competitive ultimate frisbee
 
-![Profile Views](https://komarev.com/ghpvc/?username=karnamgyal&color=blue&style=flat)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karma-namgyal/)
+![Profile Views](https://komarev.com/ghpvc/?username=karnamgyal&color=black&style=flat-square&label=views)
+
+</div>
+
+---
+
+### 🛠️ stuff i've built
+
+| | |
+|---|---|
+| 🌌 [**Starglazers**](https://github.com/karnamgyal/starry-night) | ML for mapping & forecasting light pollution · 🥈 Ignition Hacks 2026 |
+| 🦾 [**Post-Stroke Rehab**](https://github.com/post-stroke-rehab) | sEMG signals → motor intent prediction · UTMIST |
+| 😴 [**Sleep Stage Classifier**](https://github.com/karnamgyal/sleep-stage-classifier) | deep learning on biosignal time-series |
+| 👁️ [**Verbatim**](https://github.com/karnamgyal/HWB_Project) | camera text → speech for the visually impaired · 🥈 Hack Without Borders |
+
+<div align="center">
+
+<sub>✨ annie, are you ok? ✨</sub>
+
+</div>
