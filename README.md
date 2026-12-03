@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="michael-jackson-smooth-loop%20(1).gif" width="380" alt="Michael Jackson" />
+<img src="https://media.giphy.com/media/11NZRcK005AM4o/giphy.gif" width="300" alt="Michael Jackson pixel art by haydiroket" />
 
-### <samp>Karma Namgyal</samp>
+## <samp>Karma Namgyal</samp>
 
 <samp>Incoming PEY @ Zynga</samp><br/>
 <samp>ML Researcher @ UHN</samp><br/>
