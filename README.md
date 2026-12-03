@@ -1,10 +1,8 @@
 <div align="center">
 
-<!-- GIF goes here -->
-
 # hi, i'm karma
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=C9A227&center=true&vCenter=true&width=520&lines=%3E+loading+HIStory.exe+...;%3E+heal_the_world(make_it_a_better_place%3DTrue);%3E+ECE+%40+UofT+%7C+ML+Researcher+%40+UHN;%3E+off+the+keyboard%3A+competitive+ultimate+frisbee" alt="typing intro" />
+<img src="assets/heal-the-world.svg" width="600" alt="terminal running heal_the_world.py" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karma-namgyal/)
 ![Profile Views](https://komarev.com/ghpvc/?username=karnamgyal&color=C9A227&style=flat-square&label=views)

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250" role="img" aria-label="Terminal running heal_the_world.py">
+  <style>
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; font-size: 14px; }
+    .prompt { fill: #C9A227; }
+    .cmd { fill: #E6EDF3; }
+    .dim { fill: #7D8590; }
+    .ok { fill: #3FB950; }
+    .gold { fill: #E3B341; font-weight: 700; }
+    .title { fill: #7D8590; font-size: 12px; }
+
+    .reveal { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); }
+    .l1 { animation: type1 14s steps(44, end) infinite; }
+    .l2 { animation: type2 14s steps(30, end) infinite; }
+    .l3 { animation: type3 14s steps(30, end) infinite; }
+    .l4 { animation: type4 14s steps(30, end) infinite; }
+    .l5 { animation: type5 14s steps(30, end) infinite; }
+    .l6 { animation: type6 14s steps(36, end) infinite; }
+
+    @keyframes type1 { 0%,4% { transform: scaleX(0); } 20% { transform: scaleX(1); } 95% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+    @keyframes type2 { 0%,24% { transform: scaleX(0); } 30% { transform: scaleX(1); } 95% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+    @keyframes type3 { 0%,33% { transform: scaleX(0); } 39% { transform: scaleX(1); } 95% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+    @keyframes type4 { 0%,42% { transform: scaleX(0); } 48% { transform: scaleX(1); } 95% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+    @keyframes type5 { 0%,51% { transform: scaleX(0); } 57% { transform: scaleX(1); } 95% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+    @keyframes type6 { 0%,62% { transform: scaleX(0); } 70% { transform: scaleX(1); } 95% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+
+    .cursor { animation: blink 1s steps(1) infinite; fill: #C9A227; }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .sparkle { animation: twinkle 2.4s ease-in-out infinite; fill: #E3B341; }
+    .s2 { animation-delay: .8s; } .s3 { animation-delay: 1.6s; }
+    @keyframes twinkle { 0%,100% { opacity: .15; } 50% { opacity: 1; } }
+  </style>
+
+  <defs>
+    <clipPath id="c1"><rect class="reveal l1" x="24" y="62" width="560" height="22"/></clipPath>
+    <clipPath id="c2"><rect class="reveal l2" x="24" y="90" width="560" height="22"/></clipPath>
+    <clipPath id="c3"><rect class="reveal l3" x="24" y="114" width="560" height="22"/></clipPath>
+    <clipPath id="c4"><rect class="reveal l4" x="24" y="138" width="560" height="22"/></clipPath>
+    <clipPath id="c5"><rect class="reveal l5" x="24" y="162" width="560" height="22"/></clipPath>
+    <clipPath id="c6"><rect class="reveal l6" x="24" y="194" width="560" height="26"/></clipPath>
+  </defs>
+
+  <!-- window -->
+  <rect x="1" y="1" width="638" height="248" rx="10" fill="#0D1117" stroke="#30363D"/>
+  <rect x="1" y="1" width="638" height="34" rx="10" fill="#161B22"/>
+  <rect x="1" y="25" width="638" height="10" fill="#161B22"/>
+  <line x1="1" y1="35" x2="639" y2="35" stroke="#30363D"/>
+  <circle cx="22" cy="18" r="6" fill="#FF5F56"/>
+  <circle cx="42" cy="18" r="6" fill="#FFBD2E"/>
+  <circle cx="62" cy="18" r="6" fill="#27C93F"/>
+  <text x="320" y="22" text-anchor="middle" class="mono title">karma@HIStory: ~/neverland</text>
+
+  <!-- sparkles (rhinestone glove energy) -->
+  <path class="sparkle" d="M600 70 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z"/>
+  <path class="sparkle s2" d="M570 110 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z"/>
+  <path class="sparkle s3" d="M606 150 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z"/>
+
+  <g class="mono">
+    <text x="24" y="78" clip-path="url(#c1)"><tspan class="prompt">❯ </tspan><tspan class="cmd">python heal_the_world.py --epochs=∞</tspan></text>
+    <text x="24" y="106" clip-path="url(#c2)"><tspan class="dim">  loading HIStory ............ </tspan><tspan class="ok">done</tspan></text>
+    <text x="24" y="130" clip-path="url(#c3)"><tspan class="dim">  studying ECE @ UofT ........ </tspan><tspan class="ok">done</tspan></text>
+    <text x="24" y="154" clip-path="url(#c4)"><tspan class="dim">  training models @ UHN ...... </tspan><tspan class="ok">done</tspan></text>
+    <text x="24" y="178" clip-path="url(#c5)"><tspan class="dim">  throwing hucks (ultimate) .. </tspan><tspan class="ok">done</tspan></text>
+    <text x="24" y="212" clip-path="url(#c6)"><tspan class="ok">✓ </tspan><tspan class="gold">world: slightly healed.</tspan><tspan class="dim">  hee-hee!</tspan></text>
+  </g>
+  <rect class="cursor" x="24" y="226" width="9" height="16"/>
+</svg>
